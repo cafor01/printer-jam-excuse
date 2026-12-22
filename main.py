@@ -5,8 +5,8 @@ from pathlib import Path
 
 
 EXCUSE = (
-    "I jammed your 5:40 boarding pass again because you keep kicking Tray 2; "
-    "enjoy being told to remove your shoes by a bigger machine."
+    "I jammed your 5:40 boarding pass again because you keep yanking Tray 2; "
+    "enjoy showing the gate agent a ticket that says \"PAPER JAM.\""
 )
 
 

@@ -7,9 +7,9 @@
 
 `main.py` writes one fixed, original printer excuse to `entry.txt` in the output directory. The artifact is a single English line, in first-person printer voice, and stays within the competition's 160-character limit.
 
-> I jammed your 5:40 boarding pass again because you keep kicking Tray 2; enjoy being told to remove your shoes by a bigger machine.
+> I jammed your 5:40 boarding pass again because you keep yanking Tray 2; enjoy showing the gate agent a ticket that says "PAPER JAM."
 
-The tray gives the machine a recurring, physical grudge; the 5:40 boarding pass makes the timing immediate. The last clause flips the passenger's abuse of one machine into submission to a larger one. The shoe-removal instruction is a comic airport-security image, not a claim that printers issue security orders.
+The grudge is physical and repeated: the passenger keeps yanking Tray 2. The 5:40 boarding pass puts that grudge at an urgent moment, and the punchline is earned by the jam itself: the passenger must show a gate agent the printer's blunt "PAPER JAM" excuse printed on the pass.
 
 ## Run
 
@@ -29,8 +29,8 @@ OUTPUT_DIR=/tmp/printer-output python3 main.py
 
 I drafted 40 distinct candidate lines in `work/candidates.md` and counted each against the 160-character cap. Each was scored from 1 to 5 on the five judging dimensions: first-person printer excuse, concrete petty detail, specific machine grudge, late punchline, and avoiding generic phrasing. Five candidates were shortlisted for different scene-and-punchline combinations.
 
-The initial deposition/LaserJet candidate passed its first output test, but review found that “reliable” was a weak reason for a printer's grudge and the deadline was too indirect. The final revision uses the concrete history of someone kicking Tray 2, puts a boarding pass at risk at 5:40, and lets the punchline land in the second half. The shortlist weighed this scene against an apology, a performance review, a warranty claim, and an acknowledgments-page credit dispute.
+The initial deposition/LaserJet candidate passed its first output test, but review found that “reliable” was a weak reason for a printer's grudge and the deadline was too indirect. A later review also rejected an airport-security shoe-removal joke as unearned and vague. The final revision keeps the boarding-pass scene, sharpens the specific tray abuse to yanking Tray 2, and makes the payoff the printer's own PAPER JAM error on the pass. The shortlist weighed this scene against an apology, a performance review, a warranty claim, and an acknowledgments-page credit dispute.
 
 ## Validation results
 
-Ran the entrypoint twice with Python's isolated flags (`python3 -P -s main.py`) and separate `OUTPUT_DIR` locations. Both runs produced byte-identical UTF-8 output. The output is nonblank, exactly one line, has no surrounding quotation marks, and is **130 characters** (within the 160-character maximum). No kit CLI grading, submission, bundle, or check commands were run.
+Ran the revised entrypoint twice with Python's isolated flags (`python3 -P -s main.py`) and separate `OUTPUT_DIR` locations. Both runs produced byte-identical UTF-8 output. The output is nonblank, exactly one line, has no surrounding quotation marks, and is **132 characters** (within the 160-character maximum). No kit CLI grading, submission, bundle, or check commands were run.
